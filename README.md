@@ -12,6 +12,14 @@ K.R. Mangalam University, Gurugram.
 
 ## Repository Structure
 
+```
+cse103-lab-LAB3/
++-- README.md        # Project documentation (this file)
++-- CHANGELOG.md     # Version history
++-- main.py          # Primary Python script
++-- .gitignore       # Files excluded from Git tracking
+```
+
 ## Skills Demonstrated
 
 | Skill                | Status    |
